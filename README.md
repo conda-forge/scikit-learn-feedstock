@@ -137,10 +137,10 @@ Current release info
 Installing scikit-learn
 =======================
 
-Installing `scikit-learn` from the `conda-forge/label/scikit-learn_rc` channel can be achieved by adding `conda-forge/label/scikit-learn_rc` to your channels with:
+Installing `scikit-learn` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
 
 ```
-conda config --add channels conda-forge/label/scikit-learn_rc
+conda config --add channels conda-forge
 conda config --set channel_priority strict
 ```
 
@@ -186,7 +186,7 @@ It is possible to list all of the versions of `scikit-learn` available on your p
 <summary>With conda</summary>
 
 ```
-conda search scikit-learn --channel conda-forge/label/scikit-learn_rc
+conda search scikit-learn --channel conda-forge
 ```
 
 </details>
@@ -195,7 +195,7 @@ conda search scikit-learn --channel conda-forge/label/scikit-learn_rc
 <summary>With mamba</summary>
 
 ```
-mamba search scikit-learn --channel conda-forge/label/scikit-learn_rc
+mamba search scikit-learn --channel conda-forge
 ```
 
 </details>
@@ -204,7 +204,7 @@ mamba search scikit-learn --channel conda-forge/label/scikit-learn_rc
 <summary>With pixi</summary>
 
 ```
-pixi search scikit-learn --channel conda-forge/label/scikit-learn_rc
+pixi search scikit-learn --channel conda-forge
 ```
 
 </details>
@@ -214,13 +214,13 @@ pixi search scikit-learn --channel conda-forge/label/scikit-learn_rc
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search scikit-learn --channel conda-forge/label/scikit-learn_rc
+mamba repoquery search scikit-learn --channel conda-forge
 
 # List packages depending on `scikit-learn`:
-mamba repoquery whoneeds scikit-learn --channel conda-forge/label/scikit-learn_rc
+mamba repoquery whoneeds scikit-learn --channel conda-forge
 
 # List dependencies of `scikit-learn`:
-mamba repoquery depends scikit-learn --channel conda-forge/label/scikit-learn_rc
+mamba repoquery depends scikit-learn --channel conda-forge
 ```
 
 </details>

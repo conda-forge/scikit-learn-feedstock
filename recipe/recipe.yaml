@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.0rc1"
+  version: "1.9.1"
   # X.Y.Z-N used in rare cases for PyPI releases
   version_sanitized: ${{ (version | split("-"))[0] }}
 
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/scikit-learn/scikit-learn/archive/${{ version }}.tar.gz
-  sha256: 07930257fbe523297c682c25dfaf5f84f4715ab6c526aacbdfb802d206f1f97f
+  sha256: bee6fd6ceb15b61057e47154614232f5cac411f21d42305d7d7e395962905a67
 
 build:
   number: 1
@@ -111,8 +111,6 @@ extra:
     - ocefpaf
     - lesteve
     - jnothman
-    - rth
-    - adrinjalali
     - glemaitre
     - jeremiedbb
     - thomasjpfan
