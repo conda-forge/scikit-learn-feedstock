@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.0.rc1"
+  version: "1.10.0rc1"
   # X.Y.Z-N used in rare cases for PyPI releases
   version_sanitized: ${{ (version | split("-"))[0] }}
 
