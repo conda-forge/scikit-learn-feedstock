@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.0rc1"
+  version: "1.10.0rc1"
   # X.Y.Z-N used in rare cases for PyPI releases
   version_sanitized: ${{ (version | split("-"))[0] }}
 
@@ -11,11 +11,11 @@ package:
 
 source:
   url: https://github.com/scikit-learn/scikit-learn/archive/${{ version }}.tar.gz
-  sha256: 07930257fbe523297c682c25dfaf5f84f4715ab6c526aacbdfb802d206f1f97f
+  sha256: fdbda7ebb6901ebdbe0bdd6e2963f418a878464a1def8622bbd37c6449fd1e44 
 
 build:
-  number: 1
-  skip: python_impl == "pypy" or match(python, "<3.11")
+  number: 0
+  skip: python_impl == "pypy" or match(python, "<3.12")
 
 requirements:
   build:
@@ -54,8 +54,8 @@ requirements:
       then: libgomp
   run:
     - python
-    - numpy >=1.24.1
-    - scipy >=1.10.0
+    - numpy >=1.26.3
+    - scipy >=1.12.0
     - joblib >=1.4.0
     - threadpoolctl >=3.5.0
     - narwhals >=2.0.1
@@ -111,8 +111,6 @@ extra:
     - ocefpaf
     - lesteve
     - jnothman
-    - rth
-    - adrinjalali
     - glemaitre
     - jeremiedbb
     - thomasjpfan
