@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://github.com/scikit-learn/scikit-learn/archive/${{ version }}.tar.gz
-  sha256: fdbda7ebb6901ebdbe0bdd6e2963f418a878464a1def8622bbd37c6449fd1e44 
+  sha256: fdbda7ebb6901ebdbe0bdd6e2963f418a878464a1def8622bbd37c6449fd1e44
 
 build:
-  number: 0
+  number: 1
   skip: python_impl == "pypy" or match(python, "<3.12")
 
 requirements:
