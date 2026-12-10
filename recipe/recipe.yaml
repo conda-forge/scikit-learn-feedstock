@@ -104,6 +104,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - betatim
     - amueller
     - astaric
     - jakirkham
