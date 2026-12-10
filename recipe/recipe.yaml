@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.1"
+  version: "1.10.0"
   # X.Y.Z-N used in rare cases for PyPI releases
   version_sanitized: ${{ (version | split("-"))[0] }}
 
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://github.com/scikit-learn/scikit-learn/archive/${{ version }}.tar.gz
-  sha256: bee6fd6ceb15b61057e47154614232f5cac411f21d42305d7d7e395962905a67
+  sha256: 96a191bd617d7e77a28b6ae211584f2c1192dc2baca32f5ac276a251a750f378
 
 build:
-  number: 2
+  number: 0
   skip: python_impl == "pypy" or match(python, "<3.11")
 
 requirements:
