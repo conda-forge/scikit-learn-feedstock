@@ -1,4 +1,6 @@
 bot:
+  version_updates:
+    skip: true
   abi_migration_branches:
   - rc
 build_platform:
